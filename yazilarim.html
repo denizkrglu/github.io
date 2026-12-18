@@ -34,6 +34,8 @@
         footer a:focus-visible { outline-color: #f6f2ec; }
         #mobile-menu-btn[aria-expanded="true"] .ikon-ac,
         #mobile-menu-btn[aria-expanded="false"] .ikon-kapat { display: none; }
+        /* Üst menü: küçük harfli, harf aralığı olmadan (ana sayfayla aynı) */
+        .nav-link { font-size: .875rem; font-weight: 400; text-transform: none; letter-spacing: 0; }
     </style>
 </head>
 <body class="bg-cream text-ink font-sans antialiased selection:bg-line selection:text-navy">
@@ -41,18 +43,14 @@
     <header class="fixed w-full bg-cream/95 backdrop-blur-md border-b border-line z-50">
         <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex justify-between items-center h-20">
-                <div class="flex flex-col">
-                    <a href="index.html" class="py-1 -my-1 font-display text-[1.6rem] md:text-[1.9rem] font-semibold text-navy leading-none">
-                        Deniz Köroğlu
-                    </a>
-                    <span class="etiket text-[0.6rem] md:text-[0.66rem] text-bordo mt-2">
-                        Klinik Psikolog &amp; Psikoterapist
-                    </span>
-                </div>
+                <a href="index.html" class="py-1 -my-1 font-display text-[1.6rem] md:text-[1.9rem] font-semibold text-navy leading-none">
+                    Deniz Köroğlu
+                </a>
 
-                <nav class="hidden lg:flex lg:space-x-10" aria-label="Ana menü">
-                    <a href="index.html#hakkimda" class="nav-link">Hakkımda</a>
+                <nav class="hidden lg:flex items-center gap-8" aria-label="Ana menü">
+                    <a href="index.html" class="nav-link">Ana Sayfa</a>
                     <a href="index.html#calisma-alanlarim" class="nav-link">Çalışma Alanlarım</a>
+                    <a href="index.html#hakkimda" class="nav-link">Hakkımda</a>
                     <a href="index.html#yaklasimim" class="nav-link">Yaklaşımım</a>
                     <a href="yazilarim.html" class="nav-link text-bordo after:w-full" aria-current="page">Yazılarım</a>
                     <a href="index.html#iletisim" class="nav-link">İletişim</a>
@@ -73,11 +71,12 @@
 
         <div id="mobile-menu" class="hidden lg:hidden bg-cream border-t border-line">
             <div class="px-4 pt-2 pb-6 space-y-1 shadow-lg">
-                <a href="index.html#hakkimda" class="etiket block px-4 py-4 text-navy hover:text-bordo hover:bg-sand rounded-sm transition-colors mobile-link">Hakkımda</a>
-                <a href="index.html#calisma-alanlarim" class="etiket block px-4 py-4 text-navy hover:text-bordo hover:bg-sand rounded-sm transition-colors mobile-link">Çalışma Alanlarım</a>
-                <a href="index.html#yaklasimim" class="etiket block px-4 py-4 text-navy hover:text-bordo hover:bg-sand rounded-sm transition-colors mobile-link">Yaklaşımım</a>
-                <a href="yazilarim.html" aria-current="page" class="etiket block px-4 py-4 text-bordo hover:text-bordo hover:bg-sand rounded-sm transition-colors mobile-link">Yazılarım</a>
-                <a href="index.html#iletisim" class="etiket block px-4 py-4 text-navy hover:text-bordo hover:bg-sand rounded-sm transition-colors mobile-link">İletişim</a>
+                <a href="index.html" class="font-label text-[0.9375rem] block px-4 py-3 text-navy hover:text-bordo hover:bg-sand rounded-sm transition-colors mobile-link">Ana Sayfa</a>
+                <a href="index.html#calisma-alanlarim" class="font-label text-[0.9375rem] block px-4 py-3 text-navy hover:text-bordo hover:bg-sand rounded-sm transition-colors mobile-link">Çalışma Alanlarım</a>
+                <a href="index.html#hakkimda" class="font-label text-[0.9375rem] block px-4 py-3 text-navy hover:text-bordo hover:bg-sand rounded-sm transition-colors mobile-link">Hakkımda</a>
+                <a href="index.html#yaklasimim" class="font-label text-[0.9375rem] block px-4 py-3 text-navy hover:text-bordo hover:bg-sand rounded-sm transition-colors mobile-link">Yaklaşımım</a>
+                <a href="yazilarim.html" aria-current="page" class="font-label text-[0.9375rem] block px-4 py-3 text-bordo hover:text-bordo hover:bg-sand rounded-sm transition-colors mobile-link">Yazılarım</a>
+                <a href="index.html#iletisim" class="font-label text-[0.9375rem] block px-4 py-3 text-navy hover:text-bordo hover:bg-sand rounded-sm transition-colors mobile-link">İletişim</a>
             </div>
         </div>
     </header>
@@ -102,7 +101,7 @@
     <footer class="bg-navy py-12 text-center">
         <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
             <h3 class="font-display text-[1.5rem] font-semibold text-cream mb-2">Deniz Köroğlu</h3>
-            <p class="etiket text-cream/70 mb-7">Klinik Psikolog &amp; Psikoterapist</p>
+            <p class="etiket text-cream/70 mb-7">Klinik Psikolog</p>
 
             <div class="flex justify-center items-center gap-2 mb-6">
                 <a href="https://www.linkedin.com/in/denizkoroglu/" target="_blank" rel="noopener noreferrer" class="w-11 h-11 flex items-center justify-center text-cream/70 hover:text-cream transition-colors" title="LinkedIn" aria-label="LinkedIn">
