@@ -4,18 +4,18 @@
     <meta charset="UTF-8">
     <meta name="google-site-verification" content="uekM4NdE7B8jPbP-_lYoXEEUL_DrVb2HESD8OKpwsRI" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Deniz Köroğlu — Klinik Psikolog ve Psikoterapist, Ankara</title>
+    <title>Deniz Köroğlu — Klinik Psikolog · Psikanalitik Psikoterapi, Ankara</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400;1,500&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Poppins:wght@400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
 
-    <meta name="description" content="Deniz Köroğlu - Klinik Psikolog & Psikoterapist">
+    <meta name="description" content="Klinik Psikolog Deniz Köroğlu. Ankara Çankaya’da yüz yüze ve çevrim içi; yetişkinler ve çiftlerle psikanalitik psikoterapi.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://denizkoroglu.com/">
-    <meta property="og:title" content="Deniz Köroğlu — Klinik Psikolog ve Psikoterapist, Ankara">
-    <meta property="og:description" content="Deniz Köroğlu - Klinik Psikolog & Psikoterapist">
+    <meta property="og:title" content="Deniz Köroğlu — Klinik Psikolog · Psikanalitik Psikoterapi, Ankara">
+    <meta property="og:description" content="Ankara Çankaya’da yüz yüze ve çevrim içi; yetişkinler ve çiftlerle psikanalitik psikoterapi.">
     <meta property="og:image" content="https://denizkoroglu.com/og-gorsel.jpg">
     <link rel="icon" href="SiteBanner.png" type="image/png">
 
@@ -24,7 +24,7 @@
       "@context": "https://schema.org",
       "@type": "Person",
       "name": "Deniz Köroğlu",
-      "jobTitle": "Klinik Psikolog, Psikoterapist",
+      "jobTitle": "Klinik Psikolog",
       "url": "https://denizkoroglu.com/",
       "address": {
         "@type": "PostalAddress",
@@ -68,8 +68,108 @@
         #mobile-menu-btn[aria-expanded="true"] .ikon-ac,
         #mobile-menu-btn[aria-expanded="false"] .ikon-kapat { display: none; }
         @media (prefers-reduced-motion: reduce) {
-            .acilir, .ok { transition: none; }
+            .acilir, .ok, .giris-link svg, .alan-ok { transition: none; }
             html { scroll-behavior: auto !important; }
+        }
+
+        /* Üst menü: küçük harfli, harf aralığı olmadan (büyük harfli etiketlerdeki aralık burada kullanılmıyor) */
+        .nav-link { font-size: .875rem; font-weight: 400; text-transform: none; letter-spacing: 0; }
+
+        /* ---------- GİRİŞ (ana sayfanın ilk ekranı) ---------- */
+        .giris { padding-top: 5rem; background: #f6f2ec; }   /* üstteki boşluk = sabit menünün yüksekliği */
+        .giris-bant { background: #173442; }
+        .giris-izgara { display: grid; grid-template-columns: minmax(0, 1fr); }
+
+        .giris-metin { padding: 2.25rem 0 1.75rem; }
+        .giris-unvan {
+            font-family: Poppins, system-ui, sans-serif; font-size: .68rem; font-weight: 500;
+            text-transform: uppercase; letter-spacing: .18em; color: #a3ad8f;
+        }
+        .giris-ad {
+            margin-top: .9rem;
+            font-family: "Cormorant Garamond", Georgia, serif; font-weight: 500;
+            font-size: clamp(3.1rem, 6.2vw, 5.1rem); line-height: .95; color: #f6f2ec;
+        }
+        .giris-alt {
+            margin-top: 1rem; max-width: 30rem;
+            font-size: clamp(1.0625rem, 1.5vw, 1.2rem); line-height: 1.6; color: rgba(246, 242, 236, .82);
+        }
+        .giris-dugmeler { margin-top: 2rem; display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.75rem; }
+        .giris-dugme {
+            display: inline-flex; align-items: center; min-height: 3rem; padding: 0 1.4rem; border-radius: .2rem;
+            background: #f6f2ec; color: #173442;
+            font-family: Poppins, system-ui, sans-serif; font-size: .9rem; font-weight: 500;
+            transition: background-color .15s;
+        }
+        .giris-dugme:hover { background: #eee8df; }
+        .giris-link {
+            display: inline-flex; align-items: center; gap: .5rem; min-height: 3rem;
+            font-family: Poppins, system-ui, sans-serif; font-size: .9rem; color: rgba(246, 242, 236, .88);
+            transition: color .15s;
+        }
+        .giris-link:hover { color: #f6f2ec; }
+        .giris-link svg { transition: transform .2s ease; }
+        .giris-link:hover svg { transform: translateX(3px); }
+        .giris-bant a:focus-visible { outline-color: #f6f2ec; }
+
+        /* Portre bandın altına taşar: negatif alt boşluk kadar aşağı sarkar */
+        .giris-portre {
+            position: relative; z-index: 1; margin: 0 0 -2.75rem;
+            aspect-ratio: 3 / 2; overflow: hidden; border-radius: .2rem; background: #eee8df;
+        }
+        .giris-portre img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center 45%; }
+
+        /* Görüşme biçimleri: telefonda alt alta, geniş ekranda yan yana ve portrenin alt kenarıyla aynı çizgide */
+        .giris-bicim {
+            padding: 4rem 0 1.25rem; border-bottom: 1px solid #dcd3c6;
+            display: flex; flex-direction: column; gap: .45rem;
+            font-family: Poppins, system-ui, sans-serif; font-size: .8125rem; line-height: 1.5; color: #5f686e;
+        }
+        .giris-bicim li { display: flex; align-items: center; gap: .55rem; }
+        .giris-bicim svg { width: 1rem; height: 1rem; flex-shrink: 0; }
+
+        @media (min-width: 768px) {
+            .giris-izgara { grid-template-columns: minmax(0, 1fr) 17rem; column-gap: 3rem; align-items: center; }
+            .giris-metin { padding: 3.5rem 0; }
+            .giris-portre { aspect-ratio: 2 / 3; margin-bottom: -3.75rem; }
+            .giris-portre img { object-position: center 80%; }
+            .giris-bicim { padding: 0; min-height: 3.75rem; justify-content: center; gap: .2rem; }
+        }
+        @media (min-width: 1024px) {
+            .giris-izgara { grid-template-columns: minmax(0, 1fr) 21rem; }
+            .giris-bicim { flex-direction: row; flex-wrap: wrap; align-items: center; justify-content: flex-start; gap: .5rem 1.1rem; }
+            .giris-bicim li + li::before {
+                content: ""; width: 3px; height: 3px; border-radius: 50%; background: currentColor; opacity: .55;
+                margin-right: .55rem;
+            }
+        }
+        @media (min-width: 1280px) {
+            .giris-izgara { grid-template-columns: minmax(0, 1fr) 24rem; }
+        }
+
+        /* ---------- ÇALIŞMA ALANLARIM ---------- */
+        .calisma { padding: 3.75rem 0 4rem; }
+        .alan-vurgu {
+            margin-top: 2.75rem; max-width: 46rem; padding-left: 1.25rem; border-left: 1px solid #4e070c;
+            font-family: "Cormorant Garamond", Georgia, serif; font-style: italic; font-weight: 400;
+            font-size: clamp(1.45rem, 2.3vw, 1.85rem); line-height: 1.38; color: #173442; text-wrap: pretty;
+        }
+        .alan-liste { margin-top: 2rem; display: grid; grid-template-columns: minmax(0, 1fr); border-bottom: 1px solid #dcd3c6; }
+        .alan-satir { border-top: 1px solid #dcd3c6; }
+        .alan-dugme {
+            display: flex; align-items: center; gap: .85rem; width: 100%; min-height: 4rem; padding: 1rem 0; text-align: left;
+            font-family: "Cormorant Garamond", Georgia, serif; font-weight: 600;
+            font-size: clamp(1.55rem, 2.4vw, 2.05rem); line-height: 1.2; color: #173442; transition: color .15s;
+        }
+        .alan-dugme:hover { color: #4e070c; }
+        .alan-ok { width: 1.1rem; height: 1.1rem; flex-shrink: 0; color: #4e070c; transition: transform .3s ease; }
+        .alan-dugme:hover .alan-ok { transform: translateX(3px); }
+        .alan-dugme[aria-expanded="true"] .alan-ok { transform: rotate(90deg); }
+        .alan-metin { padding-bottom: 1.5rem; max-width: 34rem; font-size: 1.0625rem; line-height: 1.85; color: #3e4950; }
+        @media (min-width: 768px) {
+            .calisma { padding: 5rem 0 7rem; }
+            .alan-vurgu { margin-top: 3.5rem; padding-left: 2rem; }
+            .alan-liste { margin-top: 3.25rem; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 4rem; align-items: start; }
         }
     </style>
 </head>
@@ -78,18 +178,14 @@
     <header class="fixed w-full bg-cream/95 backdrop-blur-md border-b border-line z-50">
         <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex justify-between items-center h-20">
-                <div class="flex flex-col">
-                    <a href="#" class="py-1 -my-1 font-display text-[1.6rem] md:text-[1.9rem] font-semibold text-navy leading-none">
-                        Deniz Köroğlu
-                    </a>
-                    <span class="etiket text-[0.6rem] md:text-[0.66rem] text-bordo mt-2">
-                        Klinik Psikolog &amp; Psikoterapist
-                    </span>
-                </div>
+                <a href="#" class="py-1 -my-1 font-display text-[1.6rem] md:text-[1.9rem] font-semibold text-navy leading-none">
+                    Deniz Köroğlu
+                </a>
 
-                <nav class="hidden lg:flex lg:space-x-10" aria-label="Ana menü">
-                    <a href="#hakkimda" class="nav-link">Hakkımda</a>
+                <nav class="hidden lg:flex items-center gap-8" aria-label="Ana menü">
+                    <a href="#anasayfa" class="nav-link">Ana Sayfa</a>
                     <a href="#calisma-alanlarim" class="nav-link">Çalışma Alanlarım</a>
+                    <a href="#hakkimda" class="nav-link">Hakkımda</a>
                     <a href="#yaklasimim" class="nav-link">Yaklaşımım</a>
                     <a href="yazilarim.html" class="nav-link">Yazılarım</a>
                     <a href="#iletisim" class="nav-link">İletişim</a>
@@ -110,65 +206,168 @@
 
         <div id="mobile-menu" class="hidden lg:hidden bg-cream border-t border-line">
             <div class="px-4 pt-2 pb-6 space-y-1 shadow-lg">
-                <a href="#hakkimda" class="etiket block px-4 py-4 text-navy hover:text-bordo hover:bg-sand rounded-sm transition-colors mobile-link">Hakkımda</a>
-                <a href="#calisma-alanlarim" class="etiket block px-4 py-4 text-navy hover:text-bordo hover:bg-sand rounded-sm transition-colors mobile-link">Çalışma Alanlarım</a>
-                <a href="#yaklasimim" class="etiket block px-4 py-4 text-navy hover:text-bordo hover:bg-sand rounded-sm transition-colors mobile-link">Yaklaşımım</a>
-                <a href="yazilarim.html" class="etiket block px-4 py-4 text-navy hover:text-bordo hover:bg-sand rounded-sm transition-colors mobile-link">Yazılarım</a>
-                <a href="#iletisim" class="etiket block px-4 py-4 text-navy hover:text-bordo hover:bg-sand rounded-sm transition-colors mobile-link">İletişim</a>
+                <a href="#anasayfa" class="font-label text-[0.9375rem] block px-4 py-3 text-navy hover:text-bordo hover:bg-sand rounded-sm transition-colors mobile-link">Ana Sayfa</a>
+                <a href="#calisma-alanlarim" class="font-label text-[0.9375rem] block px-4 py-3 text-navy hover:text-bordo hover:bg-sand rounded-sm transition-colors mobile-link">Çalışma Alanlarım</a>
+                <a href="#hakkimda" class="font-label text-[0.9375rem] block px-4 py-3 text-navy hover:text-bordo hover:bg-sand rounded-sm transition-colors mobile-link">Hakkımda</a>
+                <a href="#yaklasimim" class="font-label text-[0.9375rem] block px-4 py-3 text-navy hover:text-bordo hover:bg-sand rounded-sm transition-colors mobile-link">Yaklaşımım</a>
+                <a href="yazilarim.html" class="font-label text-[0.9375rem] block px-4 py-3 text-navy hover:text-bordo hover:bg-sand rounded-sm transition-colors mobile-link">Yazılarım</a>
+                <a href="#iletisim" class="font-label text-[0.9375rem] block px-4 py-3 text-navy hover:text-bordo hover:bg-sand rounded-sm transition-colors mobile-link">İletişim</a>
             </div>
         </div>
     </header>
 
-    <!-- ANASAYFA -->
-    <section id="anasayfa" class="pt-28 pb-16 md:pt-40 md:pb-24 bg-cream">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-[1.65fr_1fr] items-center gap-12 md:gap-16">
+    <!-- ANASAYFA: lacivert bant; solda unvan, isim ve düğmeler, sağda bandın altına taşan portre.
+         Bandın altında görüşme biçimleri (yüz yüze / çevrim içi). Ölçüler en alttaki "GİRİŞ" stillerinde. -->
+    <section id="anasayfa" class="giris">
+        <div class="giris-bant">
+            <div class="giris-izgara max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="giris-metin">
+                    <p class="giris-unvan">Klinik Psikolog</p>
+                    <h1 class="giris-ad">Deniz Köroğlu</h1>
+                    <p class="giris-alt">Yetişkinler ve çiftlerle psikanalitik psikoterapi</p>
 
-            <div>
-                <h1 class="font-display font-medium text-navy leading-[1.15] text-[clamp(2.4rem,4.6vw,3.5rem)] text-balance">
-                    Kendinizi ve ilişkilerinizi
-                    <em class="block mt-[0.2rem] font-normal text-bordo text-[0.92em]">daha derinden anlamak için</em>
-                </h1>
-
-                <div class="mt-[1.65rem] max-w-[36rem] text-[1.0625rem] leading-[1.8] text-muted space-y-4">
-                    <p>
-                        Tekrarlayan ilişki örüntülerini, duygusal güçlükleri ve kendinizle kurduğunuz ilişkiyi birlikte düşünmek ve anlamlandırmak için psikanalitik psikoterapi bir alan sunar.
-                    </p>
-                    <p>
-                        Yetişkin bireyler ve çiftlerle, Ankara Çankaya'da yüz yüze ve çevrim içi psikoterapi süreçleri yürütüyorum.
-                    </p>
+                    <div class="giris-dugmeler">
+                        <a href="#iletisim" class="giris-dugme">Randevu ve İletişim</a>
+                        <a href="#yaklasimim" class="giris-link">
+                            Nasıl çalışıyorum?
+                            <svg class="w-4 h-4" fill="none" viewBox="0 0 16 16" stroke="currentColor" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.4" d="M3 8h10M9 4l4 4-4 4"/>
+                            </svg>
+                        </a>
+                    </div>
                 </div>
 
-                <div class="mt-8 flex flex-wrap gap-[0.9rem]">
-                    <a href="#iletisim" class="inline-flex items-center justify-center min-h-[3rem] px-4 sm:px-[1.35rem] py-[0.7rem] rounded-[0.2rem] border border-navy bg-navy text-cream font-sans text-[0.9375rem] sm:text-[1rem] leading-normal hover:bg-navy-deep hover:border-navy-deep transition-colors">
-                        İletişim ve randevu
-                    </a>
+                <!-- Portre: telefonda yatay, geniş ekranda dikey kırpılır; yüzün yeri "object-position" ile ayarlanır -->
+                <figure class="giris-portre">
+                    <img src="PP.jpg" alt="Klinik Psikolog Deniz Köroğlu" fetchpriority="high" decoding="async">
+                </figure>
+            </div>
+        </div>
 
-                    <a href="#yaklasimim" class="inline-flex items-center justify-center min-h-[3rem] px-4 sm:px-[1.35rem] py-[0.7rem] rounded-[0.2rem] border border-line bg-transparent text-navy font-sans text-[0.9375rem] sm:text-[1rem] leading-normal hover:border-navy hover:bg-sand transition-colors">
-                        Nasıl Çalışıyorum?
-                    </a>
-                </div>
+        <div class="giris-izgara max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <ul class="giris-bicim" aria-label="Görüşme biçimleri">
+                <li>
+                    <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M19.5 10c0 5.25-7.5 11-7.5 11s-7.5-5.75-7.5-11a7.5 7.5 0 0 1 15 0z"/>
+                        <circle cx="12" cy="10" r="2.5" stroke-width="1.5"/>
+                    </svg>
+                    Ankara, Çankaya’da yüz yüze
+                </li>
+                <li>
+                    <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                        <rect x="2.75" y="6" width="13" height="12" rx="2" stroke-width="1.5"/>
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15.75 10.25l5.5-3v9.5l-5.5-3"/>
+                    </svg>
+                    Çevrim içi görüşme
+                </li>
+            </ul>
+        </div>
+    </section>
 
-                <div class="mt-6 -ml-2.5 flex items-center gap-1">
-                    <a href="https://www.linkedin.com/in/denizkoroglu/" target="_blank" rel="noopener noreferrer" class="w-11 h-11 flex items-center justify-center text-navy hover:text-bordo transition-colors" title="LinkedIn" aria-label="LinkedIn">
-                        <svg class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                            <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
-                        </svg>
-                    </a>
-                    <a href="https://www.instagram.com/pskdenizkoroglu/" target="_blank" rel="noopener noreferrer" class="w-11 h-11 flex items-center justify-center text-navy hover:text-bordo transition-colors" title="Instagram" aria-label="Instagram">
-                        <svg class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                            <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/>
-                        </svg>
-                    </a>
-                    <a href="https://baskent.academia.edu/DenizKoroglu" target="_blank" rel="noopener noreferrer" class="w-11 h-11 flex items-center justify-center text-navy hover:text-bordo transition-colors" title="Academia.edu" aria-label="Academia.edu">
-                        <i class="ai ai-academia text-[24px]" aria-hidden="true"></i>
-                    </a>
-                </div>
+    <!-- ÇALIŞMA ALANLARIM: giriş bölümünün hemen ardından (taslaktaki sıra) -->
+    <section id="calisma-alanlarim" class="calisma bg-cream">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <h2 class="bolum-baslik">Çalışma Alanlarım</h2>
+
+            <!-- İki çalışma biçimi: başlığa ya da oka tıklanınca açıklaması açılır -->
+            <div class="alan-liste">
+                <article class="alan-satir">
+                    <h3>
+                        <button type="button" class="alan-dugme" aria-expanded="false" aria-controls="alan-yetiskin">
+                            Yetişkinlerle Psikoterapi
+                            <svg class="alan-ok" fill="none" viewBox="0 0 16 16" stroke="currentColor" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3" d="M3 8h10M9 4l4 4-4 4"/>
+                            </svg>
+                        </button>
+                    </h3>
+                    <div id="alan-yetiskin" class="acilir" inert>
+                        <div>
+                            <p class="alan-metin">
+                                Yetişkinlerle, psikanalitik bir çerçevede yüz yüze ya da çevrim içi çalışıyorum. Görüşmeler haftada en az bir seans olacak şekilde düzenli olarak sürdürülür. Tekrarlayan güçlükleri, ilişkileri ve kişinin kendisiyle kurduğu bağı birlikte ele alırız.
+                            </p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="alan-satir">
+                    <h3>
+                        <button type="button" class="alan-dugme" aria-expanded="false" aria-controls="alan-cift">
+                            Çiftlerle Psikoterapi
+                            <svg class="alan-ok" fill="none" viewBox="0 0 16 16" stroke="currentColor" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3" d="M3 8h10M9 4l4 4-4 4"/>
+                            </svg>
+                        </button>
+                    </h3>
+                    <div id="alan-cift" class="acilir" inert>
+                        <div>
+                            <p class="alan-metin">
+                                İlişkide tekrarlayan çatışmaları, iletişim kopukluklarını ve karşılanmayan duygusal ihtiyaçları birlikte anlamaya yönelik bir süreçtir. Amaç, kimin haklı olduğunu bulmak değil, çiftin aynı döngüye nasıl girdiğini görebilmesi ve birbirini daha açık duyabilmesidir.
+                            </p>
+                        </div>
+                    </div>
+                </article>
             </div>
 
-            <!-- Portre: sabit 4:5 oran, fotoğrafın boyutu ne olursa olsun aynı ölçüde görünür -->
-            <figure class="w-full max-w-[17rem] sm:max-w-[20rem] lg:max-w-[22rem] mx-auto md:mr-0 aspect-[4/5] overflow-hidden rounded-[0.2rem] bg-sand">
-                <img src="PP.jpg" alt="Klinik Psikolog Deniz Köroğlu" fetchpriority="high" decoding="async" class="block w-full h-full object-cover object-[center_60%] filter grayscale-[20%]">
-            </figure>
+            <!-- Öne çıkan cümle -->
+            <p class="alan-vurgu">
+                Tekrarlayan ilişki örüntülerini, duygusal güçlükleri ve kendinizle kurduğunuz ilişkiyi birlikte düşünmek ve anlamlandırmak için psikanalitik psikoterapi bir alan sunar.
+            </p>
+
+            <!-- Nasıl: görüşme biçimi, ikisinin altında daha sakin bir not -->
+            <div class="calisma-not mt-12 md:mt-14 iki-sutun gap-y-3 py-7 border-y border-line">
+                <p class="etiket text-bordo md:pt-[0.55rem]">Yüz yüze ve çevrim içi</p>
+                <p class="text-[1rem] leading-[1.8] text-ink">
+                    Ankara Çankaya'da yüz yüze görüşmelerin yanı sıra, Ankara dışında veya yurt dışında yaşayan, Türkçe düşünen ve konuşan yetişkinlerle çevrim içi çalışıyorum. Göç, aidiyet, kültürel geçişler ve uzakta olmanın getirdiği kayıplar da bu süreçte ele aldığım temalar arasındadır.
+                </p>
+            </div>
+
+            <!-- SIKLIKLA ÇALIŞTIĞIM TEMALAR -->
+            <h3 class="mt-16 md:mt-20 font-display font-medium text-navy leading-[1.1] text-[clamp(1.9rem,3vw,2.4rem)]">
+                Sıklıkla Çalıştığım Temalar
+            </h3>
+
+            <dl class="mt-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-10 lg:gap-x-14 gap-y-7">
+                <div class="tema">
+                    <dt>Tekrarlayan ilişki döngüleri</dt>
+                    <dd>Aynı çatışmanın farklı kişilerle yeniden kurulması, yakınlaşma ve uzaklaşma arasında sıkışma.</dd>
+                </div>
+                <div class="tema">
+                    <dt>İçsel çatışmalar</dt>
+                    <dd>İstediğiyle yapabildiği arasında kalma, kendine karşı sertlik, karar verememe.</dd>
+                </div>
+                <div class="tema">
+                    <dt>Kendilik ve özdeğer süreçleri</dt>
+                    <dd>Kendini yetersiz, sahte ya da görünmez hissetme, eleştiriye aşırı duyarlılık, onay arayışı.</dd>
+                </div>
+                <div class="tema">
+                    <dt>Kaygı ve zorlantılar</dt>
+                    <dd>Sürekli tetikte olma hali, bedende gerginlik ve uykunun bozulması, tekrarlayan düşünce ve ritüeller.</dd>
+                </div>
+                <div class="tema">
+                    <dt>Depresyon ve isteksizlik</dt>
+                    <dd>Anlam kaybı, çekilme, uzun süren düşük ruh hali.</dd>
+                </div>
+                <div class="tema">
+                    <dt>Kayıp ve yas</dt>
+                    <dd>Ölüm, ayrılık ya da adı konmamış kayıplar.</dd>
+                </div>
+                <div class="tema">
+                    <dt>Travmatik yaşantılar</dt>
+                    <dd>Tekil olaylar ve süregiden örselenmeler.</dd>
+                </div>
+                <div class="tema">
+                    <dt>Göç, aidiyet ve kültürel geçişler</dt>
+                    <dd>Uzakta olmanın getirdiği kopukluk ve kayıplar.</dd>
+                </div>
+                <div class="tema">
+                    <dt>Yaratıcılık ve performans</dt>
+                    <dd>Sahne kaygısı, üretememe, kendini ortaya koymanın zorluğu.</dd>
+                </div>
+            </dl>
+
+
+
         </div>
     </section>
 
@@ -181,10 +380,10 @@
                 <div>
                     <div class="govde space-y-6">
                         <p>
-                            Merhaba, ben Deniz Köroğlu. Klinik psikolog ve psikoterapistim. Ankara Çankaya’daki özel pratiğimde, yetişkinlerle ve çiftlerle yüz yüze ve çevrim içi çalışıyorum. Klinik pratiğimi, aldığım eğitimler ve süpervizyonlar doğrultusunda psikanalitik yaklaşımla sürdürüyorum. Akademik ve klinik pratiğimi harmanlayarak çalışmalar üretmeyi seviyorum.
+                            Merhaba, ben Deniz Köroğlu. Klinik psikoloğum. Ankara Çankaya’daki özel pratiğimde, yetişkinlerle ve çiftlerle yüz yüze ve çevrim içi çalışıyorum. Klinik pratiğimi, aldığım eğitimler ve süpervizyonlar doğrultusunda psikanalitik yaklaşımla sürdürüyorum.
                         </p>
                         <p>
-                            Klinik çalışmalarımda kişinin kendisiyle ve başkalarıyla kurduğu ilişkiler, özdeğerle ilgili güçlükler ve tekrar eden ilişkisel döngüler üzerinde duruyorum; yaratıcılık, kendini ortaya koyma, kayıp ve yas da ilgilendiğim temalar arasında. Müzik de bu ilginin bir parçası. ODTÜ Psikanalitik Track bünyesindeki Müzikoanaliz çalışma grubunda sanatın ve müziğin ruhsallığa izdüşümlerini psikanalizle inceliyorum.
+                            Klinik çalışmalarımda kişinin kendisiyle ve başkalarıyla kurduğu ilişkiler, özdeğerle ilgili güçlükler ve tekrar eden ilişkisel döngüler üzerinde duruyorum; yaratıcılık, kendini ortaya koyma, kayıp ve yas da ilgilendiğim temalar arasında. Müzik de bu ilginin bir parçası. ODTÜ Psikanalitik Track bünyesindeki Müzikoanaliz çalışma grubunda sanatın ve müziğin ruhsallığa izdüşümlerini psikanalizle inceliyor, METU Big Band’de vokalist olarak yer alıyorum. Akademik ilgilerimle klinik deneyimimin birbirini beslediği çalışmalar üretmeyi seviyorum.
                         </p>
                     </div>
 
@@ -280,7 +479,7 @@
                                     <p class="kalem-alt">ODTÜ Psikanalitik Track · Araştırmacı ve müzisyen</p>
                                 </li>
                                 <li class="kalem">
-                                    <p class="kalem-baslik">Araştırmacı psikolog</p>
+                                    <p class="kalem-baslik">Araştırmacı</p>
                                     <p class="kalem-alt">Başkent Üniversitesi Kriz ve Travma Araştırmaları Laboratuvarı</p>
                                     <p class="kalem-alt">TÜBİTAK projesi: Aile Sisteminde Travmanın Deneyimleme ve Aktarım Biçimlerinin İncelenmesi</p>
                                 </li>
@@ -296,11 +495,11 @@
                             <ul>
                                 <li class="kalem">
                                     <p class="kalem-baslik">Özel Sağlık Meslek Hizmet Birimi (yönetmelikten önceki adıyla Veritas Psikoterapi)</p>
-                                    <p class="kalem-alt">Kurucu, klinik psikolog ve psikoterapist</p>
+                                    <p class="kalem-alt">Kurucu, klinik psikolog</p>
                                 </li>
                                 <li class="kalem">
                                     <p class="kalem-baslik">Çankaya Psikoterapi</p>
-                                    <p class="kalem-alt">Klinik psikolog ve psikoterapist</p>
+                                    <p class="kalem-alt">Klinik psikolog</p>
                                 </li>
                                 <li class="kalem">
                                     <p class="kalem-baslik">Başkent Üniversitesi Stres Yönetimi Uygulama ve Araştırma Merkezi</p>
@@ -319,9 +518,20 @@
 
                         <div class="egitim-satir">
                             <h3 class="etiket">Gönüllü Çalışmalar</h3>
-                            <p class="text-[1rem] leading-[1.8] text-ink">
-                                Türk Psikologlar Derneği bünyesinde 6 Şubat depremlerinin ardından Deprem Psikososyal Dayanışma Ağı (DEPSDA) kapsamında deprem bölgesindeki saha çalışmalarında; 30 Ekim İzmir depremi, yangın ve sel afetlerinin ardından yürütülen çalışmalarda ve pandemi döneminde <span class="whitespace-nowrap">Covid-19</span> destek hattında gönüllü olarak görev aldım. ODTÜ Erişilebilir Psikoterapi Projesi'nde üniversite öğrencilerine yönelik psikososyal destek çalışmalarına katıldım.
-                            </p>
+                            <ul>
+                                <li class="kalem">
+                                    <p class="kalem-baslik">Uçan Süpürge Vakfı</p>
+                                    <p class="kalem-alt">Kadınların ruh sağlığını toplumsal cinsiyet eşitliği perspektifinden ele alan çalışmalara gönüllü olarak katkı sunuyor, bireysel psikoterapi süreçlerine eşlik ediyorum.</p>
+                                </li>
+                                <li class="kalem">
+                                    <p class="kalem-baslik">Türk Psikologlar Derneği</p>
+                                    <p class="kalem-alt">6 Şubat depremlerinin ardından deprem bölgesinde, 30 Ekim İzmir depremi ile yangın ve sel afetlerinin sonrasında sahada ve pandemi döneminde psikososyal destek hattında gönüllü olarak çalıştım.</p>
+                                </li>
+                                <li class="kalem">
+                                    <p class="kalem-baslik">ODTÜ Erişilebilir Psikoterapi Projesi</p>
+                                    <p class="kalem-alt">Üniversite öğrencilerine yönelik psikososyal destek çalışmalarında yer aldım.</p>
+                                </li>
+                            </ul>
                         </div>
 
                         <div class="egitim-satir">
@@ -343,84 +553,6 @@
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
-
-    <!-- ÇALIŞMA ALANLARIM -->
-    <section id="calisma-alanlarim" class="py-16 md:py-28 bg-cream">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-
-            <h2 class="bolum-baslik">Çalışma Alanlarım</h2>
-
-            <!-- Ne: iki çalışma biçimi, eşit düzeyde -->
-            <div class="mt-12 md:mt-14 grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-16">
-                <article class="alan">
-                    <h3>Bireysel Psikoterapi</h3>
-                    <p>
-                        Yetişkinlerle, psikanalitik bir çerçevede yüz yüze ya da çevrim içi çalışıyorum. Görüşmeler haftada en az bir seans olacak şekilde düzenli olarak sürdürülür. Tekrarlayan güçlükleri, ilişkileri ve kişinin kendisiyle kurduğu bağı birlikte ele alırız.
-                    </p>
-                </article>
-
-                <article class="alan">
-                    <h3>Çift Terapisi</h3>
-                    <p>
-                        İlişkide tekrarlayan çatışmaları, iletişim kopukluklarını ve karşılanmayan duygusal ihtiyaçları birlikte anlamaya yönelik bir süreçtir. Amaç, kimin haklı olduğunu bulmak değil, çiftin aynı döngüye nasıl girdiğini görebilmesi ve birbirini daha açık duyabilmesidir.
-                    </p>
-                </article>
-            </div>
-
-            <!-- Nasıl: görüşme biçimi, ikisinin altında daha sakin bir not -->
-            <div class="mt-12 md:mt-14 iki-sutun gap-y-3 py-7 border-y border-line">
-                <p class="etiket text-bordo md:pt-[0.55rem]">Yüz yüze ve çevrim içi</p>
-                <p class="text-[1rem] leading-[1.8] text-ink">
-                    Ankara Çankaya'da yüz yüze görüşmelerin yanı sıra, Ankara dışında veya yurt dışında yaşayan, Türkçe düşünen ve konuşan yetişkinlerle çevrim içi çalışıyorum. Göç, aidiyet, kültürel geçişler ve uzakta olmanın getirdiği kayıplar da bu süreçte ele aldığım temalar arasındadır.
-                </p>
-            </div>
-
-            <!-- SIKLIKLA ÇALIŞTIĞIM TEMALAR -->
-            <h3 class="mt-16 md:mt-20 font-display font-medium text-navy leading-[1.1] text-[clamp(1.9rem,3vw,2.4rem)]">
-                Sıklıkla Çalıştığım Temalar
-            </h3>
-
-            <dl class="mt-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-10 lg:gap-x-14 gap-y-7">
-                <div class="tema">
-                    <dt>Tekrarlayan ilişki döngüleri</dt>
-                    <dd>Aynı çatışmanın farklı kişilerle yeniden kurulması, yakınlaşma ve uzaklaşma arasında sıkışma.</dd>
-                </div>
-                <div class="tema">
-                    <dt>İçsel çatışmalar</dt>
-                    <dd>İstediğiyle yapabildiği arasında kalma, kendine karşı sertlik, karar verememe.</dd>
-                </div>
-                <div class="tema">
-                    <dt>Kendilik ve özdeğer süreçleri</dt>
-                    <dd>Kendini yetersiz, sahte ya da görünmez hissetme, eleştiriye aşırı duyarlılık, onay arayışı.</dd>
-                </div>
-                <div class="tema">
-                    <dt>Kaygı ve zorlantılar</dt>
-                    <dd>Sürekli tetikte olma hali, bedende gerginlik ve uykunun bozulması, tekrarlayan düşünce ve ritüeller.</dd>
-                </div>
-                <div class="tema">
-                    <dt>Depresyon ve isteksizlik</dt>
-                    <dd>Anlam kaybı, çekilme, uzun süren düşük ruh hali.</dd>
-                </div>
-                <div class="tema">
-                    <dt>Kayıp ve yas</dt>
-                    <dd>Ölüm, ayrılık ya da adı konmamış kayıplar.</dd>
-                </div>
-                <div class="tema">
-                    <dt>Travmatik yaşantılar</dt>
-                    <dd>Tekil olaylar ve süregiden örselenmeler.</dd>
-                </div>
-                <div class="tema">
-                    <dt>Göç, aidiyet ve kültürel geçişler</dt>
-                    <dd>Uzakta olmanın getirdiği kopukluk ve kayıplar.</dd>
-                </div>
-                <div class="tema">
-                    <dt>Yaratıcılık ve performans</dt>
-                    <dd>Sahne kaygısı, üretememe, kendini ortaya koymanın zorluğu.</dd>
-                </div>
-            </dl>
-
         </div>
     </section>
 
@@ -492,7 +624,7 @@
     <footer class="bg-navy py-12 text-center">
         <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
             <h3 class="font-display text-[1.5rem] font-semibold text-cream mb-2">Deniz Köroğlu</h3>
-            <p class="etiket text-cream/70 mb-7">Klinik Psikolog &amp; Psikoterapist</p>
+            <p class="etiket text-cream/70 mb-7">Klinik Psikolog</p>
 
             <div class="flex justify-center items-center gap-2 mb-6">
                 <a href="https://www.linkedin.com/in/denizkoroglu/" target="_blank" rel="noopener noreferrer" class="w-11 h-11 flex items-center justify-center text-cream/70 hover:text-cream transition-colors" title="LinkedIn" aria-label="LinkedIn">
@@ -559,6 +691,17 @@
             egitimDugme.scrollIntoView({ block: 'center' });
             egitimAyarla(false);
             egitimDugme.focus({ preventScroll: true });
+        });
+
+        // Çalışma Alanlarım: başlığa ya da oka tıklanınca açıklama açılıp kapanır
+        document.querySelectorAll('.alan-dugme').forEach((dugme) => {
+            const panel = document.getElementById(dugme.getAttribute('aria-controls'));
+            dugme.addEventListener('click', () => {
+                const acik = dugme.getAttribute('aria-expanded') !== 'true';
+                dugme.setAttribute('aria-expanded', acik ? 'true' : 'false');
+                panel.classList.toggle('acik', acik);
+                panel.inert = !acik;
+            });
         });
 
         // denizkoroglu.com/#egitim bağlantısıyla açık gelir
